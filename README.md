@@ -1,8 +1,8 @@
-# The Lost Kingdoms
+# The Lost Kingdoms Warden
 
 A 3D fantasy adventure in five chapters. Play as the Warden and free the lost kingdoms from their guardians.
 
-Made by Manu with Unity and Claude. The world, hero, music and sound are all generated in code from Unity primitives and procedural audio.
+Made by faazzz with Unity. The world, hero, music and sound are all generated in code from Unity primitives and procedural audio.
 
 ## Download (Windows)
 
